@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.29.1",
+  "version": "2026.11.30.1",
   "min_version": "2026.10.2",
-  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.11.29.1/gwannae-yeobi-2026.11.29.1.exe",
+  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.11.30.1/gwannae-yeobi-2026.11.30.1.exe",
   "notes": "기능 개선 및 안정화",
-  "sha256": "a0691db38433778b530d645c11c862d5f984f7ef3dd415358552b5cd35049d43",
-  "size": 42889247
+  "sha256": "b1ac5efcd8f0cb4d52a21a61872d609bb12cf9862bf8fc44a5ced87104938bb1",
+  "size": 42889814
 }
