@@ -1,8 +1,10 @@
 {
-  "version": "2026.12.10.2",
+  "version": "2026.12.10.3",
   "min_version": "2026.10.2",
-  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.12.10.2/gwannae-yeobi-2026.12.10.2.exe",
-  "notes": "기능 개선 및 안정화",
-  "sha256": "13c0418f39c7f20310f77d2527da77af49caff99f6ae356012b215ca97cb60ac",
-  "size": 45243799
+  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.12.10.3/gwannae-yeobi-2026.12.10.3.exe",
+  "notes": "프로그램 보호 및 업데이트 안정성 개선",
+  "sha256": "39697489df4959213f657ae6a6cba0ec755acb9908159cdfc12e38acc78daf57",
+  "size": 50162367,
+  "signing_key": "work-apps-20261210",
+  "signature": "VTCFPee8dOVR7xQ9fQhu9WjNSAL2Ipl/f1UBn3ZbTzkriRSFOE3Bnn5+T6YuriTjefdQXqFtX0M4j6B2n+sOBA=="
 }
