@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.1",
+  "version": "2026.12.10.2",
   "min_version": "2026.10.2",
-  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.12.10.1/gwannae-yeobi-2026.12.10.1.exe",
-  "notes": "프로그램 시작 시 사용자 확인 화면 개선",
-  "sha256": "50688d6387d397b9ff4bb4335d97412cb876211db93dd8462dcd6f0c08ae2c09",
-  "size": 42887915
+  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.12.10.2/gwannae-yeobi-2026.12.10.2.exe",
+  "notes": "기능 개선 및 안정화",
+  "sha256": "13c0418f39c7f20310f77d2527da77af49caff99f6ae356012b215ca97cb60ac",
+  "size": 45243799
 }
