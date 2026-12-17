@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.13.1",
+  "version": "2026.12.17.2",
   "min_version": "2026.10.2",
-  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.12.13.1/gwannae-yeobi-2026.12.13.1.exe",
-  "notes": "다음 버전부터 실행 시 자동 업데이트 · 대화 연결 안정화 및 무음 알림 개선",
-  "sha256": "c68cd653c84bc0ce80e07b056ecd073320dcdd50fad156995e43803b93aee035",
-  "size": 51067848,
+  "download_url": "https://github.com/dsa123345a-oss/chuljang-cal/releases/download/v2026.12.17.2/gwannae-yeobi-2026.12.17.2.exe",
+  "notes": "한 PC에서 업무 프로그램 5종의 PC 코드를 공유합니다. 승인 및 중지 권한은 프로그램별로 유지됩니다.",
+  "sha256": "50ffea1e717874c4db8452ea471bd4dde913ed541be562b8bf132e9431f782d0",
+  "size": 51112737,
   "signing_key": "work-apps-20261210",
-  "signature": "g6dZmHcx/ob9LwLY61pnYKUXn6Kutvym9tQ0xmceWrkstIFz9fT9so3dGmdNsSXupqEkMSC8IhsTvuyD4Z4GCA=="
+  "signature": "LYj0f0OJWI49+Z3I7XFili32qe3+LWvLx1WOpQMd/LkX8Eta2aX92fVBUhfQgsU3wB1/da7c1sqzj6CqNLlVAw=="
 }
